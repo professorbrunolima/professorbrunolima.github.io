@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://professorbrunolima.github.io/sitemap.xml
